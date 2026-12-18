@@ -1,5 +1,8 @@
 # Parks I've Wandered
 
+A map of the national parks and nature spots I've visited, built from my own Google Maps location history. Each place shows up as a glowing item on a 3D satellite map. Click one and the camera flies down to it, shows when I was there, and draws the road trip I took to get there. It even plays a theme song that the browser makes up on the fly. My raw location data stays on my computer and is never published.
+
+
 A 3D satellite map of the US national parks I've visited. Visited parks, nature spots and other places show as glowing 3D pickup items. Clicking one flies down into the terrain and shows when I was there, and the road trip draws itself in orange.
 
 - **Map:** `mockup/index.html` (served at `/`). Built with MapLibre GL (satellite imagery + terrain) and three.js (the animated items).
